@@ -1,0 +1,27 @@
+/*una clase se selecciona con un punto */
+
+.verde{
+    background-color: rgb(105, 216, 105);
+    color: rgb(211, 202, 202);
+    margin-right: 15px;
+
+}
+
+.rojo{
+    background-color: rgb(194, 74, 74);
+    color: rgb(233, 213, 213);
+}
+
+.botones{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 25px;
+
+}
+
+.salir{
+    background-color: rgb(68, 68, 207);
+    margin-left: 25px;
+    color: rgb(196, 184, 184);
+}
